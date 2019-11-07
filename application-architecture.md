@@ -1,1 +1,0 @@
-The project will be created using the python programing language. Along with the Django Framework to create web application.

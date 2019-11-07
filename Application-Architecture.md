@@ -1,0 +1,1 @@
+The project will be created using the python programming language. Along with the Django Framework to create a web application. Unit testing will be done using Django unit-testing and finally Semaphor will check each commit automatically with an automatic unit test.
